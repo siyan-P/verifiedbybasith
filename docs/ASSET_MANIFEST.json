@@ -1,0 +1,83 @@
+[
+  {
+    "path": "/images/hero/hero-desktop.webp",
+    "width": 767,
+    "height": 349,
+    "bytes": 20544,
+    "alt": "Wide sports coupe at dusk",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/hero/hero-mobile.webp",
+    "width": 311,
+    "height": 349,
+    "bytes": 14988,
+    "alt": "Front view of dark sports coupe",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/showroom/showroom.webp",
+    "width": 453,
+    "height": 349,
+    "bytes": 28880,
+    "alt": "Concept luxury showroom",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/categories/luxury-sedan.webp",
+    "width": 511,
+    "height": 322,
+    "bytes": 19244,
+    "alt": "Black executive sedan",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/categories/premium-suv.webp",
+    "width": 510,
+    "height": 322,
+    "bytes": 19446,
+    "alt": "Dark luxury SUV",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/categories/performance.webp",
+    "width": 511,
+    "height": 322,
+    "bytes": 19624,
+    "alt": "Silver sports coupe",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/categories/electric.webp",
+    "width": 511,
+    "height": 349,
+    "bytes": 20370,
+    "alt": "Electric grand tourer",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/gallery/interior.webp",
+    "width": 510,
+    "height": 349,
+    "bytes": 20106,
+    "alt": "Cognac leather interior",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  },
+  {
+    "path": "/images/gallery/wheel.webp",
+    "width": 511,
+    "height": 349,
+    "bytes": 22506,
+    "alt": "Alloy wheel close-up",
+    "source": "AI-generated concept montage; not actual inventory or premises",
+    "status": "development concept; client approval required"
+  }
+]
