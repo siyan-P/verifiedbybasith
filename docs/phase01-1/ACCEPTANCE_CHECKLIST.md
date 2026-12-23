@@ -1,0 +1,13 @@
+# Acceptance checklist
+- [ ] Existing project audit and baseline screenshot/metrics recorded.
+- [ ] No unrelated source changes; existing brand content, SEO, navigation, enquiry behavior preserved.
+- [ ] Hero and sticky verification storytelling polished on desktop; mobile natural scrolling.
+- [ ] Editorial reveal, category transitions, hotspot details, journey progress and gallery interactions functional.
+- [ ] Local images load; alpha edges, object-fit and responsive crop inspected; no fake inventory or showroom claims.
+- [ ] No unnecessary 3D/sequence dependencies; optional modules off without valid assets.
+- [ ] All content readable without animation and with reduced motion; keyboard navigation, focus restoration, semantic controls and contrast checked.
+- [ ] Responsive checks at 320,375,390,430,768,1024,1440,1920; no horizontal overflow or new layout shifts.
+- [ ] Existing enquiry validation and category prefilling tested; truthful error/disabled states preserved.
+- [ ] Lint, typecheck, unit/E2E and build results recorded; unavailable commands explicitly noted.
+- [ ] Baseline/final Lighthouse and bundle transfer compared; target >=90 preferably 95, LCP <=2.5s, INP <=200ms, CLS <=0.1. Field INP requires real usage data.
+- [ ] Final report with screenshots, changes, performance tradeoffs and production asset needs.

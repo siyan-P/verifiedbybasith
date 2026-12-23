@@ -1,6 +1,6 @@
 # verifiedbybasith
 
-Phase 01 is a premium pre-owned automotive landing page. The supplied project brief, design references and concept images remain in `docs/`, `references/` and `public/`. The public spelling and wordmark are provisional. The nine supplied AI-generated images are concept material pending replacement with licensed client photography.
+Phase 01 is a premium pre-owned automotive landing page. The supplied project brief, design references and concept images remain in `docs/`, `references/` and `public/`. The public spelling and wordmark are provisional. The AI-generated landing page images are concept material pending replacement with licensed client photography.
 
 ## Local development
 
@@ -12,6 +12,8 @@ npm run dev
 ```
 
 Open `http://localhost:3000`. A fresh installation shows the landing page and category prefill. Online submission is disabled until the server configuration and approved privacy notice are available. Missing direct contact, social and privacy links are hidden.
+
+The [Phase 01.1 experience report](docs/phase01-1/EXPERIENCE_UPGRADE_REPORT.md) records the cinematic changes, motion switches, screenshots and validation results.
 
 ## Project structure
 
@@ -43,7 +45,7 @@ See [PLANS.md](PLANS.md) for the validation record.
 ## Staging and production
 
 1. Use Node.js 22 on the host. Copy `.env.example` into your local environment or enter the values in the hosting dashboard. Keep `SITE_INDEXABLE=false` on previews and use the build-time configuration for public details. Rebuild after changing public copy, contact details or metadata.
-2. Confirm the public name, approved wordmark, tagline, services, FAQ, direct contact channels, and social links. Replace the nine concept images with licensed desktop and mobile photos. Update the corresponding dimensions, alt text, captions and asset manifest. Supply the approved 1200×630 share image as a local file under `public/images/` and set `APPROVED_OG_IMAGE_PATH`. [Image configuration](https://nextjs.org/docs/app/api-reference/components/image)
+2. Confirm the public name, approved wordmark, tagline, services, FAQ, direct contact channels, and social links. Replace the concept images with licensed desktop and mobile photos. Update the corresponding dimensions, alt text, captions and asset manifest. Supply the approved 1200×630 share image as a local file under `public/images/` and set `APPROVED_OG_IMAGE_PATH`. [Image configuration](https://nextjs.org/docs/app/api-reference/components/image)
 3. Publish client-approved privacy copy via `APPROVED_PRIVACY_NOTICE`. Separate plain-text paragraphs with blank lines. Before accepting enquiries, confirm the controller, provider disclosures, retention and deletion process with the client.
 4. Configure Resend with a verified sending domain, a restricted sending key and the approved recipient. Configure a dedicated Upstash Redis database for rate limiting. Set a unique random `ENQUIRY_HMAC_SECRET` of at least 32 characters. The service stores a keyed digest of the client IP in Redis for ten minutes and allows five requests per window. Resend receives a keyed idempotency key so identical submissions can be retried without a second email within its idempotency window. [Resend idempotency keys](https://resend.com/changelog/idempotency-keys) · [Upstash Redis REST API](https://upstash.com/docs/redis/features/restapi)
 5. On Vercel the endpoint uses the platform’s forwarded client IP. On another host, configure a trusted ingress to overwrite the named `ENQUIRY_TRUSTED_IP_HEADER` with a single client IP and prevent access to the app around that ingress. Submission requires the trusted header, delivery settings and privacy copy. [Vercel request headers](https://vercel.com/docs/headers/request-headers)

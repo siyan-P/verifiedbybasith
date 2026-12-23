@@ -5,6 +5,7 @@ const config: NextConfig = {
   devIndicators: false,
   images: {
     deviceSizes: [320, 480, 640, 768, 1024, 1440, 1920],
+    qualities: [75, 85],
     imageSizes: [160, 240],
   },
 };

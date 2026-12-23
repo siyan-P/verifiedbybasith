@@ -1,0 +1,8 @@
+# Asset integration
+All actual files are in public/images/experience/phase01-1. Use ASSET_MANIFEST.json as the authoritative dimensions and integrity record. Browser URLs omit the public prefix. The reference PNGs illustrate composition, not exact final styling.
+
+Hero background is empty architecture; vehicle foreground is a separate WebP with real alpha, derived from a concept cutout. Compose with absolute positioning within a fixed-aspect container and add a restrained grounding shadow. Inspect edges against dark and light backgrounds before use. The generated mobile concept has limited resolution and is not a native portrait photograph; prefer the existing mobile image or use a non-stretched object-fit crop after visual review. Use hero-poster as fallback only if preferable to existing approved imagery.
+
+Hotspot imagery: headlight, wheel, rear and interior. Material detail and gauge can support verification storytelling, but are not evidence of actual inspection. Showroom ambience is illustrative architecture. Category photographs are reused from the original AI concept montage; no vehicle is represented as inventory. Do not label a specific model or manufacturer based on generated imagery alone. Lifestyle road is decorative. Production replacement requires approved, coherent, higher-resolution images.
+
+No external URLs are needed. Use Next Image with actual sizes and explicit dimensions, lazy-load detail imagery and avoid unnecessary preloading. Keep existing images when higher quality. Never copy generated moodboard labels into factual metadata; those labels are not authoritative.

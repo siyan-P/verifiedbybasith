@@ -1,0 +1,175 @@
+{
+  "note": "Native crop sizes, not production resolution targets. All imagery illustrative, not actual inventory. Moodboard labels are illustrative and may be inaccurate.",
+  "assets": [
+    {
+      "path": "public/images/experience/phase01-1/hero-background.webp",
+      "width": 598,
+      "height": 208,
+      "bytes": 13524,
+      "alpha": false,
+      "role": "empty architectural layer",
+      "provenance": "AI concept montage crop",
+      "sha256": "ddb62d1c763f2baa29168f74b0a03858d71c92c94aab317d100529f7fb9ac602"
+    },
+    {
+      "path": "public/images/experience/phase01-1/hero-mobile-cinematic.webp",
+      "width": 201,
+      "height": 164,
+      "bytes": 5560,
+      "alpha": false,
+      "role": "portrait-oriented hero concept; crop with object-fit",
+      "provenance": "AI concept montage crop",
+      "sha256": "4c3ed358244a190a59d007a2116d4d2fd872ec6fd7c1948a957b7c21bc031ddd"
+    },
+    {
+      "path": "public/images/experience/phase01-1/detail-headlight.webp",
+      "width": 252,
+      "height": 246,
+      "bytes": 11574,
+      "alpha": false,
+      "role": "lighting hotspot",
+      "provenance": "AI concept montage crop",
+      "sha256": "735b9ab3c148ff180bd947abc9d0093ae68387275970ca3d0038d154cb7a38aa"
+    },
+    {
+      "path": "public/images/experience/phase01-1/detail-interior.webp",
+      "width": 353,
+      "height": 151,
+      "bytes": 11386,
+      "alpha": false,
+      "role": "interior hotspot",
+      "provenance": "AI concept montage crop",
+      "sha256": "2a38a8ba55b3d47ea4dc13ca569268bf766be6a0f599d202015b1c825b7bcd4b"
+    },
+    {
+      "path": "public/images/experience/phase01-1/detail-wheel.webp",
+      "width": 244,
+      "height": 246,
+      "bytes": 11734,
+      "alpha": false,
+      "role": "wheel hotspot",
+      "provenance": "AI concept montage crop",
+      "sha256": "ac83ea9c11db281632234e4701bd3d63d9b1c4e0bc555c7667d1127a89ebaf8d"
+    },
+    {
+      "path": "public/images/experience/phase01-1/detail-rear.webp",
+      "width": 210,
+      "height": 246,
+      "bytes": 6718,
+      "alpha": false,
+      "role": "exterior hotspot",
+      "provenance": "AI concept montage crop",
+      "sha256": "2aa3f1aea6ce619dd6a907cbb43391fa6860457db69696fd9b4acd422a4eefc3"
+    },
+    {
+      "path": "public/images/experience/phase01-1/detail-material.webp",
+      "width": 234,
+      "height": 152,
+      "bytes": 8074,
+      "alpha": false,
+      "role": "material detail",
+      "provenance": "AI concept montage crop",
+      "sha256": "a79c39eb5323de7d093c569e28ae1d253ce5dc7cb574ac151348241323f843c7"
+    },
+    {
+      "path": "public/images/experience/phase01-1/showroom-ambience.webp",
+      "width": 292,
+      "height": 152,
+      "bytes": 6504,
+      "alpha": false,
+      "role": "illustrative architecture",
+      "provenance": "AI concept montage crop",
+      "sha256": "0ac640ed845a688caa87ed92c3b5f4c2a4bd0228fdb714e960b62f8824c67734"
+    },
+    {
+      "path": "public/images/experience/phase01-1/lifestyle-road.webp",
+      "width": 272,
+      "height": 103,
+      "bytes": 6494,
+      "alpha": false,
+      "role": "journey backdrop",
+      "provenance": "AI concept montage crop",
+      "sha256": "0f03daed0fb9ddef0bc89193717444b141b50078da35b6d039ffca3ce1f4712e"
+    },
+    {
+      "path": "public/images/experience/phase01-1/category-sedan.webp",
+      "width": 506,
+      "height": 318,
+      "bytes": 18740,
+      "alpha": false,
+      "role": "sedan",
+      "provenance": "AI concept montage crop",
+      "sha256": "28ac8fca201c277a091bfe4c757a6f1c70b481ff190e4ddd52d137828d2f4d19"
+    },
+    {
+      "path": "public/images/experience/phase01-1/category-suv.webp",
+      "width": 506,
+      "height": 318,
+      "bytes": 18856,
+      "alpha": false,
+      "role": "SUV",
+      "provenance": "AI concept montage crop",
+      "sha256": "62cfcf482171b18250073c8cdb407a4759feac69fdef4009e1eb9136d65d2640"
+    },
+    {
+      "path": "public/images/experience/phase01-1/category-performance.webp",
+      "width": 506,
+      "height": 318,
+      "bytes": 19146,
+      "alpha": false,
+      "role": "performance",
+      "provenance": "AI concept montage crop",
+      "sha256": "13bf5ad3d1f0a90beb5161e1b5bcbdb8770f5b8a9718ea1eb0244b186dc64122"
+    },
+    {
+      "path": "public/images/experience/phase01-1/category-electric.webp",
+      "width": 506,
+      "height": 344,
+      "bytes": 20460,
+      "alpha": false,
+      "role": "electric",
+      "provenance": "AI concept montage crop",
+      "sha256": "f48b7583d4597308a0b5ff4b2f46c66a094f06b80cc1ccc235c030cae7c2f4b0"
+    },
+    {
+      "path": "public/images/experience/phase01-1/hero-poster.webp",
+      "width": 762,
+      "height": 344,
+      "bytes": 20694,
+      "alpha": false,
+      "role": "static hero fallback",
+      "provenance": "AI concept montage crop",
+      "sha256": "b9d3af79bc33163860a389b9e66352e5c068064c9fab6eaa49085eef7e5ee2d6"
+    },
+    {
+      "path": "public/images/experience/phase01-1/gallery-gauge.webp",
+      "width": 241,
+      "height": 130,
+      "bytes": 4880,
+      "alpha": false,
+      "role": "instrumentation",
+      "provenance": "AI concept montage crop",
+      "sha256": "dfe305525559c4eb1aaad757355dcdbd46a9f49b14d3dfbd586326f856893b74"
+    },
+    {
+      "path": "public/images/experience/phase01-1/gallery-exterior.webp",
+      "width": 245,
+      "height": 130,
+      "bytes": 3996,
+      "alpha": false,
+      "role": "bodywork",
+      "provenance": "AI concept montage crop",
+      "sha256": "a3a176c9beece143041a1e44fbdff884ff947d8da2146832629f535229eed0cd"
+    },
+    {
+      "path": "public/images/experience/phase01-1/vehicle-foreground.webp",
+      "width": 510,
+      "height": 168,
+      "bytes": 12290,
+      "alpha": true,
+      "role": "independent transparent foreground; prototype cutout",
+      "provenance": "AI montage crop with derived alpha mask",
+      "sha256": "7adae8ec1b779f845389ed1146349834343ad10a390edd11ddcb165c41835c68"
+    }
+  ]
+}

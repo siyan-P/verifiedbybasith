@@ -1,15 +1,20 @@
 import type { Metadata } from "next";
 import { LocalImage } from "@/components/local-image";
 import { ArrowUpRight, Plus } from "lucide-react";
-import { CategoryLink } from "@/components/category-link";
+import { CinematicScene, EditorialStatement } from "@/components/cinematic-scene";
+import { Collection } from "@/components/collection";
+import { Craftsmanship } from "@/components/craftsmanship";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { Gallery } from "@/components/gallery";
 import { LandingMotion } from "@/components/landing-motion";
-import { categories, faqs, hero, journey, standards, story, trust } from "@/content/landing";
+import { VerificationChapters } from "@/components/verification-chapters";
+import { faqs, hero, journey, standards, story, trust } from "@/content/landing";
 import { contactLinks, site } from "@/config/site";
+import { cinematic } from "@/config/cinematic";
 import { features } from "@/config/features";
 import { getEnquiryConfig } from "@/lib/enquiries/delivery";
 import { intentOptions } from "@/lib/enquiries/validation";
+import "./cinematic.css";
 
 export const metadata: Metadata = { alternates: { canonical: site.origin ? "/" : undefined } };
 
@@ -36,24 +41,27 @@ export default function Home() {
 
   return (
     <main id="main" tabIndex={-1}>
-      <LandingMotion />
-      <section id="home" tabIndex={-1} className="hero" aria-labelledby="hero-heading">
+      <LandingMotion advance={cinematic.scrollMotion} />
+      <section id="home" tabIndex={-1} className="hero-chapter" aria-labelledby="hero-heading">
         <link rel="preload" as="image" fetchPriority="high" href={hero.mobile.src} media="(width < 768px)" />
         <link rel="preload" as="image" fetchPriority="high" href={hero.desktop.src} media="(width >= 768px)" />
-        <picture className="hero-media">
-          <source media="(width < 768px)" srcSet={hero.mobile.src} width={hero.mobile.width} height={hero.mobile.height} />
-          {/* Direct art-directed WebPs avoid re-encoding the lightweight concept crops. */}
-          <img {...hero.desktop} alt="" fetchPriority="high" />
-        </picture>
-        <div className="page-shell hero-inner">
-          <p className="eyebrow">{hero.eyebrow}</p>
-          <h1 id="hero-heading">{hero.heading[0]}<br />{hero.heading[1]}</h1>
-          <p className="hero-description">{hero.description}</p>
-          <div className="hero-actions flex flex-wrap">
-            <a className="button" href="#experience">Discover the experience <ArrowUpRight size={15} aria-hidden /></a>
-            <a className="button button-outline" href="#contact">Talk to an advisor</a>
+        <div className="hero" data-hero-opening>
+          <picture className="hero-media">
+            <source media="(width < 768px)" srcSet={hero.mobile.src} width={hero.mobile.width} height={hero.mobile.height} />
+            {/* Preload the matching portrait or panoramic WebP before hydration. */}
+            <img {...hero.desktop} alt="" fetchPriority="high" />
+          </picture>
+          <div className="page-shell hero-inner">
+            <p className="eyebrow">{hero.eyebrow}</p>
+            <h1 id="hero-heading">{hero.heading[0]}<br /><span>{hero.heading[1]}</span></h1>
+            <p className="hero-description">{hero.description}</p>
+            <div className="hero-actions flex flex-wrap">
+              <a className="button" href="#experience">Discover the experience <ArrowUpRight size={15} aria-hidden /></a>
+              <a className="button button-outline" href="#contact">Talk to an advisor</a>
+            </div>
           </div>
         </div>
+        {cinematic.heroDepth && <CinematicScene />}
       </section>
 
       <div className="trust-strip">
@@ -62,10 +70,14 @@ export default function Home() {
         </ul>
       </div>
 
+      <EditorialStatement />
+
       <section id="about" tabIndex={-1} className="section section-light" aria-labelledby="about-heading">
         <div className="page-shell split-grid">
-          <div className="media story-image" data-reveal>
-            <LocalImage {...story.image} alt={story.image.alt} sizes="(min-width: 1600px) 670px, (min-width: 768px) 44vw, 90vw" />
+          <div className="media story-image" data-story-visual data-reveal>
+            <div className="story-depth">
+              <LocalImage {...story.image} alt={story.image.alt} sizes="(min-width: 1600px) 670px, (min-width: 768px) 44vw, 90vw" />
+            </div>
           </div>
           <div>
             <SectionHeading id="about-heading" eyebrow={story.eyebrow} title={story.heading} />
@@ -78,40 +90,42 @@ export default function Home() {
       <section id="standard" tabIndex={-1} className="section standards" aria-labelledby="standard-heading">
         <div className="page-shell">
           <SectionHeading id="standard-heading" eyebrow="Our philosophy" title="Confidence in every detail." />
-          <Steps items={standards} />
+          {cinematic.verification ? <VerificationChapters sticky={cinematic.scrollMotion} /> : <Steps items={standards} />}
         </div>
       </section>
 
       <section className="section collection" aria-labelledby="collection-heading">
         <div className="page-shell">
           <SectionHeading id="collection-heading" eyebrow="Automotive collection" title="Explore the extraordinary." />
-          <div className="category-grid">
-            {categories.map(({ id, label, description, width, height, alt }) => (
-              <article key={id} className="category" data-reveal>
-                <div className="media category-image">
-                  <LocalImage src={`/images/categories/${id}.webp`} alt={alt} width={width} height={height}
-                    sizes="(min-width: 1600px) 350px, (min-width: 1024px) 23vw, (min-width: 768px) 30vw, 45vw" />
-                </div>
-                <h3>{label}</h3>
-                <p>{description}</p>
-                <CategoryLink id={id} label={label} />
-              </article>
-            ))}
-          </div>
+          <Collection showcase={cinematic.collection} />
           <p className="caption">Illustrative categories. Images are AI-generated concepts.</p>
         </div>
       </section>
 
+      {cinematic.hotspots && (
+        <section id="craftsmanship" className="section craftsmanship" aria-labelledby="craftsmanship-heading">
+          <div className="page-shell">
+            <SectionHeading id="craftsmanship-heading" eyebrow="Automotive craftsmanship" title="The finer details." />
+            <Craftsmanship />
+            <p className="caption">AI-generated concept imagery.</p>
+          </div>
+        </section>
+      )}
+
       <section id="experience" tabIndex={-1} className="section section-light journey" aria-labelledby="experience-heading">
         <div className="page-shell">
           <SectionHeading id="experience-heading" eyebrow="The experience" title="Your journey. Our attention to detail." />
-          <Steps items={journey} />
+          <div className="journey-track" data-journey={cinematic.journeyProgress && cinematic.scrollMotion ? "" : undefined}>
+            {cinematic.journeyProgress && cinematic.scrollMotion && <div className="journey-progress" aria-hidden="true" />}
+            <Steps items={journey} />
+          </div>
         </div>
       </section>
 
       <section id="gallery" tabIndex={-1} className="section" aria-labelledby="gallery-heading">
         <div className="page-shell">
-          <SectionHeading id="gallery-heading" eyebrow="Automotive lifestyle" title="The finer details." />
+          <SectionHeading id="gallery-heading" eyebrow={cinematic.hotspots ? "Gallery" : "Automotive lifestyle"}
+            title={cinematic.hotspots ? "Automotive lifestyle." : "The finer details."} />
           <Gallery />
           <p className="caption">AI-generated concept imagery.</p>
         </div>

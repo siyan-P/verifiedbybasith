@@ -1,0 +1,12 @@
+{
+  "desktop": {
+    "scriptEncodedBytes": 144693,
+    "resourceTransferBytes": 302167,
+    "scriptCount": 7
+  },
+  "mobile": {
+    "scriptEncodedBytes": 144693,
+    "resourceTransferBytes": 259271,
+    "scriptCount": 7
+  }
+}

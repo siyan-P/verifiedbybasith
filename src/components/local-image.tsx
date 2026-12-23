@@ -1,7 +1,7 @@
 import { getImageProps, type ImageProps } from "next/image";
 
 export function LocalImage(image: ImageProps) {
-  const { props } = getImageProps({ ...image, loading: "lazy" });
+  const { props } = getImageProps({ quality: 85, loading: "lazy", ...image });
 
   // getImageProps applies Next.js responsive sizing without hydrating each image.
   // eslint-disable-next-line @next/next/no-img-element
