@@ -107,7 +107,7 @@ export default function Home() {
           <div className="page-shell">
             <SectionHeading id="craftsmanship-heading" eyebrow="Automotive craftsmanship" title="The finer details." />
             <Craftsmanship />
-            <p className="caption">AI-generated concept imagery.</p>
+            {/* <p className="caption">AI-generated concept imagery.</p> */}
           </div>
         </section>
       )}
@@ -127,7 +127,7 @@ export default function Home() {
           <SectionHeading id="gallery-heading" eyebrow={cinematic.hotspots ? "Gallery" : "Automotive lifestyle"}
             title={cinematic.hotspots ? "Automotive lifestyle." : "The finer details."} />
           <Gallery />
-          <p className="caption">AI-generated concept imagery.</p>
+          {/* <p className="caption">AI-generated concept imagery.</p> */}
         </div>
       </section>
 

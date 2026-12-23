@@ -35,7 +35,7 @@ export function VerificationChapters({ sticky }: { sticky: boolean }) {
           ))}
         </ol>
       </div>
-      <p className="caption">AI-generated concept imagery.</p>
+      {/* <p className="caption">AI-generated concept imagery.</p> */}
     </>
   );
 }
